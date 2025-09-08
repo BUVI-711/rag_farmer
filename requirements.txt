@@ -1,0 +1,7 @@
+langchain 
+openai 
+faiss-cpu
+pypdf2 
+pandas 
+python-docx
+streamlit
